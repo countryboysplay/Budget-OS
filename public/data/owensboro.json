@@ -1,26 +1,26 @@
 {
  "key": "owensboro",
  "label": "Owensboro",
- "generated_at": "2026-12-07T15:13:57+00:00",
- "source_modified": "2026-12-07T15:13:47+00:00",
+ "generated_at": "2026-12-18T18:14:45+00:00",
+ "source_modified": "2026-12-18T18:14:22+00:00",
  "rows": [
   {
    "category": "RENEWAL",
    "section": "programs",
    "is_total": false,
-   "quotes_booked": 125,
-   "quotes_completed": 125,
+   "quotes_booked": 127,
+   "quotes_completed": 127,
    "ytd_gross": 1874,
-   "ytd_net": 1463,
+   "ytd_net": 1453,
    "est_remaining_gross": 0,
-   "est_ye_net": 1442.98,
+   "est_ye_net": 1453,
    "ye_budget": 1459.4,
-   "pct_of_budget": 98.87,
-   "ytd_net_dollars": 780495.87,
-   "est_ye_net_dollars": 779209.2,
+   "pct_of_budget": 99.56,
+   "ytd_net_dollars": 778880.65,
+   "est_ye_net_dollars": 778880.65,
    "ye_budget_dollars": 753375.1,
-   "est_variance_dollars": 25834.1,
-   "est_variance_pct": 3.43
+   "est_variance_dollars": 25505.55,
+   "est_variance_pct": 3.39
   },
   {
    "category": "OLD PROSPECTS",
@@ -35,10 +35,10 @@
    "ye_budget": 30.55,
    "pct_of_budget": 42.55,
    "ytd_net_dollars": 7080.06,
-   "est_ye_net_dollars": 6695,
+   "est_ye_net_dollars": 7080.06,
    "ye_budget_dollars": 13854.29,
-   "est_variance_dollars": -7159.29,
-   "est_variance_pct": -51.68
+   "est_variance_dollars": -6774.23,
+   "est_variance_pct": -48.9
   },
   {
    "category": "OLD PROSPECTS - PRIORITY",
@@ -49,14 +49,14 @@
    "ytd_gross": 7,
    "ytd_net": 6,
    "est_remaining_gross": 0,
-   "est_ye_net": 5.6,
+   "est_ye_net": 6,
    "ye_budget": 14.57,
-   "pct_of_budget": 38.44,
+   "pct_of_budget": 41.19,
    "ytd_net_dollars": 3774.6,
-   "est_ye_net_dollars": 3528,
+   "est_ye_net_dollars": 3774.6,
    "ye_budget_dollars": 6903.06,
-   "est_variance_dollars": -3375.06,
-   "est_variance_pct": -48.89
+   "est_variance_dollars": -3128.46,
+   "est_variance_pct": -45.32
   },
   {
    "category": "OLD CUSTOMERS",
@@ -67,14 +67,14 @@
    "ytd_gross": 59,
    "ytd_net": 43,
    "est_remaining_gross": 0,
-   "est_ye_net": 41.3,
+   "est_ye_net": 43,
    "ye_budget": 50.12,
-   "pct_of_budget": 82.41,
+   "pct_of_budget": 85.8,
    "ytd_net_dollars": 15800.35,
-   "est_ye_net_dollars": 16520,
+   "est_ye_net_dollars": 15800.35,
    "ye_budget_dollars": 24268.84,
-   "est_variance_dollars": -7748.84,
-   "est_variance_pct": -31.93
+   "est_variance_dollars": -8468.49,
+   "est_variance_pct": -34.89
   },
   {
    "category": "NEW PROSPECTS",
@@ -98,19 +98,19 @@
    "category": "DNP",
    "section": "programs",
    "is_total": false,
-   "quotes_booked": 1358,
-   "quotes_completed": 1358,
+   "quotes_booked": 1356,
+   "quotes_completed": 1356,
    "ytd_gross": 170,
-   "ytd_net": 122,
+   "ytd_net": 121,
    "est_remaining_gross": 0,
-   "est_ye_net": 120.7,
+   "est_ye_net": 121,
    "ye_budget": 153.05,
-   "pct_of_budget": 78.86,
-   "ytd_net_dollars": 56028.5,
-   "est_ye_net_dollars": 55522,
+   "pct_of_budget": 79.06,
+   "ytd_net_dollars": 55917.73,
+   "est_ye_net_dollars": 55917.73,
    "ye_budget_dollars": 68349.05,
-   "est_variance_dollars": -12827.05,
-   "est_variance_pct": -18.77
+   "est_variance_dollars": -12431.32,
+   "est_variance_pct": -18.19
   },
   {
    "category": "FIELD SALES",
@@ -139,14 +139,14 @@
    "ytd_gross": 34,
    "ytd_net": 31,
    "est_remaining_gross": 0,
-   "est_ye_net": 29.92,
+   "est_ye_net": 31,
    "ye_budget": 32.98,
-   "pct_of_budget": 90.72,
+   "pct_of_budget": 94,
    "ytd_net_dollars": 17165.94,
-   "est_ye_net_dollars": 17204,
+   "est_ye_net_dollars": 17165.94,
    "ye_budget_dollars": 13732,
-   "est_variance_dollars": 3472,
-   "est_variance_pct": 25.28
+   "est_variance_dollars": 3433.94,
+   "est_variance_pct": 25.01
   },
   {
    "category": "PICK-UPS",
@@ -157,14 +157,14 @@
    "ytd_gross": 27,
    "ytd_net": 23,
    "est_remaining_gross": 0,
-   "est_ye_net": 21.6,
+   "est_ye_net": 23,
    "ye_budget": 31.2,
-   "pct_of_budget": 69.23,
-   "ytd_net_dollars": 10407.73,
-   "est_ye_net_dollars": 10800,
+   "pct_of_budget": 73.72,
+   "ytd_net_dollars": 10352.3,
+   "est_ye_net_dollars": 10352.3,
    "ye_budget_dollars": 16229.5,
-   "est_variance_dollars": -5429.5,
-   "est_variance_pct": -33.45
+   "est_variance_dollars": -5877.2,
+   "est_variance_pct": -36.21
   },
   {
    "category": "CROSS MARKETING",
@@ -191,16 +191,16 @@
    "quotes_booked": 37,
    "quotes_completed": 37,
    "ytd_gross": 19,
-   "ytd_net": 15,
+   "ytd_net": 14,
    "est_remaining_gross": 0,
-   "est_ye_net": 14.25,
+   "est_ye_net": 14,
    "ye_budget": 31.45,
-   "pct_of_budget": 45.31,
-   "ytd_net_dollars": 5668.65,
-   "est_ye_net_dollars": 6056.25,
+   "pct_of_budget": 44.52,
+   "ytd_net_dollars": 5617.5,
+   "est_ye_net_dollars": 5617.5,
    "ye_budget_dollars": 13094.56,
-   "est_variance_dollars": -7038.31,
-   "est_variance_pct": -53.75
+   "est_variance_dollars": -7477.06,
+   "est_variance_pct": -57.1
   },
   {
    "category": "SEARCH ENGINE MARKETING",
@@ -229,14 +229,14 @@
    "ytd_gross": 29,
    "ytd_net": 22,
    "est_remaining_gross": 0,
-   "est_ye_net": 21.17,
+   "est_ye_net": 22,
    "ye_budget": 32.8,
-   "pct_of_budget": 64.54,
-   "ytd_net_dollars": 11700.7,
-   "est_ye_net_dollars": 12702,
+   "pct_of_budget": 67.07,
+   "ytd_net_dollars": 11639.76,
+   "est_ye_net_dollars": 11639.76,
    "ye_budget_dollars": 17890.68,
-   "est_variance_dollars": -5188.68,
-   "est_variance_pct": -29
+   "est_variance_dollars": -6250.92,
+   "est_variance_pct": -34.94
   },
   {
    "category": "SOC (Social Media)",
@@ -251,10 +251,10 @@
    "ye_budget": 17.25,
    "pct_of_budget": 5.8,
    "ytd_net_dollars": 987.49,
-   "est_ye_net_dollars": 990,
+   "est_ye_net_dollars": 987.49,
    "ye_budget_dollars": 8627.71,
-   "est_variance_dollars": -7637.71,
-   "est_variance_pct": -88.53
+   "est_variance_dollars": -7640.22,
+   "est_variance_pct": -88.55
   },
   {
    "category": "RET (Retargeting)",
@@ -319,14 +319,14 @@
    "ytd_gross": 24,
    "ytd_net": 18,
    "est_remaining_gross": 0,
-   "est_ye_net": 17.76,
+   "est_ye_net": 18,
    "ye_budget": 18.13,
-   "pct_of_budget": 97.94,
+   "pct_of_budget": 99.26,
    "ytd_net_dollars": 8072.46,
-   "est_ye_net_dollars": 7992,
+   "est_ye_net_dollars": 8072.46,
    "ye_budget_dollars": 10246.75,
-   "est_variance_dollars": -2254.75,
-   "est_variance_pct": -22
+   "est_variance_dollars": -2174.29,
+   "est_variance_pct": -21.22
   },
   {
    "category": "DIRECT MAIL",
@@ -443,16 +443,16 @@
    "quotes_booked": null,
    "quotes_completed": null,
    "ytd_gross": 2271,
-   "ytd_net": 1761,
+   "ytd_net": 1749,
    "est_remaining_gross": 0,
-   "est_ye_net": 1733.28,
+   "est_ye_net": 1749,
    "ye_budget": 1871.5,
-   "pct_of_budget": 92.61,
-   "ytd_net_dollars": 918818.49,
-   "est_ye_net_dollars": 918854.59,
+   "pct_of_budget": 93.45,
+   "ytd_net_dollars": 916924.98,
+   "est_ye_net_dollars": 916924.98,
    "ye_budget_dollars": 946571.54,
-   "est_variance_dollars": -27716.95,
-   "est_variance_pct": -2.93
+   "est_variance_dollars": -29646.56,
+   "est_variance_pct": -3.13
   },
   {
    "category": "INDUSTRIALS",
@@ -463,14 +463,14 @@
    "ytd_gross": 57,
    "ytd_net": 54,
    "est_remaining_gross": 0,
-   "est_ye_net": 53.01,
+   "est_ye_net": 54,
    "ye_budget": 50,
-   "pct_of_budget": 106.02,
+   "pct_of_budget": 108,
    "ytd_net_dollars": 98994.96,
-   "est_ye_net_dollars": 97180.05,
+   "est_ye_net_dollars": 98994.96,
    "ye_budget_dollars": 70000,
-   "est_variance_dollars": 27180.05,
-   "est_variance_pct": 38.83
+   "est_variance_dollars": 28994.96,
+   "est_variance_pct": 41.42
   },
   {
    "category": "SPRING AERATION",
@@ -803,16 +803,16 @@
    "quotes_booked": null,
    "quotes_completed": null,
    "ytd_gross": 419,
-   "ytd_net": 348,
+   "ytd_net": 347,
    "est_remaining_gross": 0,
-   "est_ye_net": 348,
+   "est_ye_net": 347,
    "ye_budget": 419.22,
-   "pct_of_budget": 83.01,
-   "ytd_net_dollars": 18746.76,
-   "est_ye_net_dollars": 18746.76,
+   "pct_of_budget": 82.77,
+   "ytd_net_dollars": 18602.67,
+   "est_ye_net_dollars": 18602.67,
    "ye_budget_dollars": 22686.52,
-   "est_variance_dollars": -3939.76,
-   "est_variance_pct": -17.37
+   "est_variance_dollars": -4083.85,
+   "est_variance_pct": -18
   },
   {
    "category": "MOLE CONTROL",
@@ -1258,11 +1258,11 @@
    "est_ye_net": null,
    "ye_budget": null,
    "pct_of_budget": null,
-   "ytd_net_dollars": 1391019.6,
-   "est_ye_net_dollars": 1389240.79,
+   "ytd_net_dollars": 1388982,
+   "est_ye_net_dollars": 1388982,
    "ye_budget_dollars": 1429361.32,
-   "est_variance_dollars": -40120.53,
-   "est_variance_pct": -2.81
+   "est_variance_dollars": -40379.32,
+   "est_variance_pct": -2.82
   }
  ]
 }
