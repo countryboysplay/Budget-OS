@@ -1,8 +1,8 @@
 {
  "key": "bowling-green",
  "label": "Bowling Green",
- "generated_at": "2026-12-07T15:07:04+00:00",
- "source_modified": "2026-12-07T15:06:53+00:00",
+ "generated_at": "2026-12-18T17:10:38+00:00",
+ "source_modified": "2026-12-18T17:10:15+00:00",
  "rows": [
   {
    "category": "RENEWAL",
@@ -11,16 +11,16 @@
    "quotes_booked": 173,
    "quotes_completed": 173,
    "ytd_gross": 1684,
-   "ytd_net": 1205,
+   "ytd_net": 1193,
    "est_remaining_gross": 0,
-   "est_ye_net": 1178.8,
+   "est_ye_net": 1193,
    "ye_budget": 1261.56,
-   "pct_of_budget": 93.44,
-   "ytd_net_dollars": 838800.5,
-   "est_ye_net_dollars": 825160,
+   "pct_of_budget": 94.57,
+   "ytd_net_dollars": 837235.47,
+   "est_ye_net_dollars": 837235.47,
    "ye_budget_dollars": 876315.82,
-   "est_variance_dollars": -51155.82,
-   "est_variance_pct": -5.84
+   "est_variance_dollars": -39080.35,
+   "est_variance_pct": -4.46
   },
   {
    "category": "OLD PROSPECTS",
@@ -31,14 +31,14 @@
    "ytd_gross": 44,
    "ytd_net": 33,
    "est_remaining_gross": 0,
-   "est_ye_net": 31.68,
+   "est_ye_net": 33,
    "ye_budget": 43.64,
-   "pct_of_budget": 72.6,
+   "pct_of_budget": 75.62,
    "ytd_net_dollars": 24940.74,
-   "est_ye_net_dollars": 26611.2,
+   "est_ye_net_dollars": 24940.74,
    "ye_budget_dollars": 22851.61,
-   "est_variance_dollars": 3759.59,
-   "est_variance_pct": 16.45
+   "est_variance_dollars": 2089.13,
+   "est_variance_pct": 9.14
   },
   {
    "category": "OLD PROSPECTS - PRIORITY",
@@ -49,14 +49,14 @@
    "ytd_gross": 13,
    "ytd_net": 13,
    "est_remaining_gross": 0,
-   "est_ye_net": 11.7,
+   "est_ye_net": 13,
    "ye_budget": 20.93,
-   "pct_of_budget": 55.91,
+   "pct_of_budget": 62.12,
    "ytd_net_dollars": 6264.7,
-   "est_ye_net_dollars": 5850,
+   "est_ye_net_dollars": 6264.7,
    "ye_budget_dollars": 15738.87,
-   "est_variance_dollars": -9888.87,
-   "est_variance_pct": -62.83
+   "est_variance_dollars": -9474.17,
+   "est_variance_pct": -60.2
   },
   {
    "category": "OLD CUSTOMERS",
@@ -71,10 +71,10 @@
    "ye_budget": 46.2,
    "pct_of_budget": 80.09,
    "ytd_net_dollars": 21065.58,
-   "est_ye_net_dollars": 21645,
+   "est_ye_net_dollars": 21065.58,
    "ye_budget_dollars": 30870.35,
-   "est_variance_dollars": -9225.35,
-   "est_variance_pct": -29.88
+   "est_variance_dollars": -9804.77,
+   "est_variance_pct": -31.76
   },
   {
    "category": "NEW PROSPECTS",
@@ -101,16 +101,16 @@
    "quotes_booked": 3231,
    "quotes_completed": 3231,
    "ytd_gross": 214,
-   "ytd_net": 145,
+   "ytd_net": 141,
    "est_remaining_gross": 0,
-   "est_ye_net": 141.24,
+   "est_ye_net": 141,
    "ye_budget": 212.8,
-   "pct_of_budget": 66.37,
-   "ytd_net_dollars": 87195.75,
-   "est_ye_net_dollars": 86862.6,
+   "pct_of_budget": 66.26,
+   "ytd_net_dollars": 86706.54,
+   "est_ye_net_dollars": 86706.54,
    "ye_budget_dollars": 122098.91,
-   "est_variance_dollars": -35236.31,
-   "est_variance_pct": -28.86
+   "est_variance_dollars": -35392.37,
+   "est_variance_pct": -28.99
   },
   {
    "category": "FIELD SALES",
@@ -139,14 +139,14 @@
    "ytd_gross": 34,
    "ytd_net": 32,
    "est_remaining_gross": 0,
-   "est_ye_net": 31.28,
+   "est_ye_net": 32,
    "ye_budget": 39.1,
-   "pct_of_budget": 80,
+   "pct_of_budget": 81.84,
    "ytd_net_dollars": 16846.08,
-   "est_ye_net_dollars": 18768,
+   "est_ye_net_dollars": 16846.08,
    "ye_budget_dollars": 22428.95,
-   "est_variance_dollars": -3660.95,
-   "est_variance_pct": -16.32
+   "est_variance_dollars": -5582.87,
+   "est_variance_pct": -24.89
   },
   {
    "category": "PICK-UPS",
@@ -155,16 +155,16 @@
    "quotes_booked": 109,
    "quotes_completed": 109,
    "ytd_gross": 59,
-   "ytd_net": 45,
+   "ytd_net": 43,
    "est_remaining_gross": 0,
-   "est_ye_net": 44.84,
+   "est_ye_net": 43,
    "ye_budget": 41.44,
-   "pct_of_budget": 108.2,
-   "ytd_net_dollars": 26034.3,
-   "est_ye_net_dollars": 26455.6,
+   "pct_of_budget": 103.76,
+   "ytd_net_dollars": 25932.01,
+   "est_ye_net_dollars": 25932.01,
    "ye_budget_dollars": 25700.98,
-   "est_variance_dollars": 754.62,
-   "est_variance_pct": 2.94
+   "est_variance_dollars": 231.03,
+   "est_variance_pct": 0.9
   },
   {
    "category": "CROSS MARKETING",
@@ -193,14 +193,14 @@
    "ytd_gross": 29,
    "ytd_net": 23,
    "est_remaining_gross": 0,
-   "est_ye_net": 20.3,
+   "est_ye_net": 23,
    "ye_budget": 46.75,
-   "pct_of_budget": 43.42,
+   "pct_of_budget": 49.2,
    "ytd_net_dollars": 12615.27,
-   "est_ye_net_dollars": 12180,
+   "est_ye_net_dollars": 12615.27,
    "ye_budget_dollars": 28050,
-   "est_variance_dollars": -15870,
-   "est_variance_pct": -56.58
+   "est_variance_dollars": -15434.73,
+   "est_variance_pct": -55.03
   },
   {
    "category": "SEARCH ENGINE MARKETING",
@@ -227,16 +227,16 @@
    "quotes_booked": 145,
    "quotes_completed": 145,
    "ytd_gross": 61,
-   "ytd_net": 36,
+   "ytd_net": 35,
    "est_remaining_gross": 0,
-   "est_ye_net": 35.38,
+   "est_ye_net": 35,
    "ye_budget": 47.2,
-   "pct_of_budget": 74.96,
-   "ytd_net_dollars": 29062.08,
-   "est_ye_net_dollars": 28304,
+   "pct_of_budget": 74.15,
+   "ytd_net_dollars": 28984.9,
+   "est_ye_net_dollars": 28984.9,
    "ye_budget_dollars": 31423.07,
-   "est_variance_dollars": -3119.07,
-   "est_variance_pct": -9.93
+   "est_variance_dollars": -2438.17,
+   "est_variance_pct": -7.76
   },
   {
    "category": "SOC (Social Media)",
@@ -247,14 +247,14 @@
    "ytd_gross": 21,
    "ytd_net": 12,
    "est_remaining_gross": 0,
-   "est_ye_net": 11.55,
+   "est_ye_net": 12,
    "ye_budget": 21.75,
-   "pct_of_budget": 53.1,
+   "pct_of_budget": 55.17,
    "ytd_net_dollars": 11909.52,
-   "est_ye_net_dollars": 10857,
+   "est_ye_net_dollars": 11909.52,
    "ye_budget_dollars": 15207.03,
-   "est_variance_dollars": -4350.03,
-   "est_variance_pct": -28.61
+   "est_variance_dollars": -3297.51,
+   "est_variance_pct": -21.68
   },
   {
    "category": "RET (Retargeting)",
@@ -319,14 +319,14 @@
    "ytd_gross": 53,
    "ytd_net": 39,
    "est_remaining_gross": 0,
-   "est_ye_net": 37.1,
+   "est_ye_net": 39,
    "ye_budget": 25.01,
-   "pct_of_budget": 148.35,
+   "pct_of_budget": 155.95,
    "ytd_net_dollars": 20496.84,
-   "est_ye_net_dollars": 22260,
+   "est_ye_net_dollars": 20496.84,
    "ye_budget_dollars": 16327.57,
-   "est_variance_dollars": 5932.43,
-   "est_variance_pct": 36.33
+   "est_variance_dollars": 4169.27,
+   "est_variance_pct": 25.54
   },
   {
    "category": "DIRECT MAIL",
@@ -337,14 +337,14 @@
    "ytd_gross": 22,
    "ytd_net": 19,
    "est_remaining_gross": 0,
-   "est_ye_net": 18.7,
+   "est_ye_net": 19,
    "ye_budget": 26.35,
-   "pct_of_budget": 70.97,
+   "pct_of_budget": 72.11,
    "ytd_net_dollars": 13598.68,
-   "est_ye_net_dollars": 14025,
+   "est_ye_net_dollars": 13598.68,
    "ye_budget_dollars": 15110.5,
-   "est_variance_dollars": -1085.5,
-   "est_variance_pct": -7.18
+   "est_variance_dollars": -1511.82,
+   "est_variance_pct": -10.01
   },
   {
    "category": "TELEVISION",
@@ -395,9 +395,9 @@
    "ye_budget": 0,
    "pct_of_budget": 0,
    "ytd_net_dollars": 3164.4,
-   "est_ye_net_dollars": 3200,
+   "est_ye_net_dollars": 3164.4,
    "ye_budget_dollars": 0,
-   "est_variance_dollars": 3200,
+   "est_variance_dollars": 3164.4,
    "est_variance_pct": 0
   },
   {
@@ -443,16 +443,16 @@
    "quotes_booked": null,
    "quotes_completed": null,
    "ytd_gross": 2291,
-   "ytd_net": 1644,
+   "ytd_net": 1625,
    "est_remaining_gross": 0,
-   "est_ye_net": 1604.57,
+   "est_ye_net": 1625,
    "ye_budget": 1832.72,
-   "pct_of_budget": 87.55,
-   "ytd_net_dollars": 1111994.44,
-   "est_ye_net_dollars": 1102178.4,
+   "pct_of_budget": 88.67,
+   "ytd_net_dollars": 1109760.73,
+   "est_ye_net_dollars": 1109760.73,
    "ye_budget_dollars": 1222123.65,
-   "est_variance_dollars": -119945.25,
-   "est_variance_pct": -9.81
+   "est_variance_dollars": -112362.92,
+   "est_variance_pct": -9.19
   },
   {
    "category": "INDUSTRIALS",
@@ -461,15 +461,15 @@
    "quotes_booked": null,
    "quotes_completed": null,
    "ytd_gross": 22,
-   "ytd_net": 19,
+   "ytd_net": 18,
    "est_remaining_gross": 0,
-   "est_ye_net": 18.55,
+   "est_ye_net": 18,
    "ye_budget": 0,
    "pct_of_budget": 0,
-   "ytd_net_dollars": 33805.94,
-   "est_ye_net_dollars": 33012.78,
+   "ytd_net_dollars": 33506.82,
+   "est_ye_net_dollars": 33506.82,
    "ye_budget_dollars": 0,
-   "est_variance_dollars": 33012.78,
+   "est_variance_dollars": 33506.82,
    "est_variance_pct": 0
   },
   {
@@ -820,16 +820,16 @@
    "is_total": false,
    "quotes_booked": null,
    "quotes_completed": null,
-   "ytd_gross": 14,
-   "ytd_net": 14,
+   "ytd_gross": 15,
+   "ytd_net": 15,
    "est_remaining_gross": 0,
-   "est_ye_net": 14,
+   "est_ye_net": 15,
    "ye_budget": 0,
    "pct_of_budget": 0,
-   "ytd_net_dollars": 1250.06,
-   "est_ye_net_dollars": 1250.06,
+   "ytd_net_dollars": 1249.95,
+   "est_ye_net_dollars": 1249.95,
    "ye_budget_dollars": 0,
-   "est_variance_dollars": 1250.06,
+   "est_variance_dollars": 1249.95,
    "est_variance_pct": 0
   },
   {
@@ -1258,11 +1258,11 @@
    "est_ye_net": 0.72,
    "ye_budget": null,
    "pct_of_budget": null,
-   "ytd_net_dollars": 1662669.98,
-   "est_ye_net_dollars": 1652060.78,
+   "ytd_net_dollars": 1660137.04,
+   "est_ye_net_dollars": 1660137.04,
    "ye_budget_dollars": 1706081.44,
-   "est_variance_dollars": -54020.67,
-   "est_variance_pct": -3.17
+   "est_variance_dollars": -45944.4,
+   "est_variance_pct": -2.69
   }
  ]
 }
